@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0F1B2E">
+  <title>Marketer’s Store | الرئيسية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Marketer’s Store"><span>Marketer’s</span> <b>Store</b></a>
+    <button class="menu-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="main-nav" aria-label="التنقل الرئيسي">
+      <a class="active" href="index.html">الرئيسية</a><a href="books.html">الكتب</a><a href="products.html">المنتجات</a><a href="about.html">من نحن</a><a href="contact.html">تواصل معنا</a>
+      <button class="icon-button search-toggle" type="button" aria-label="بحث"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg></button>
+      <button class="icon-button cart-toggle" type="button" aria-label="فتح السلة"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.5a2 2 0 0 0 1.9-1.4L22 8H6"></path><circle cx="10" cy="20" r="1"></circle><circle cx="18" cy="20" r="1"></circle></svg><span class="cart-count">0</span></button>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy"><h1><span>بوابتك إلى</span> <em>النجاح</em></h1><p>اكتشف كتب التسويق والمبيعات المختارة، ومنتجات مصممة للمسوقين، لتجد كل ما يلهم شغفك</p><a class="primary-link" href="books.html">تصفح الكتب</a></div>
+      <div class="hero-covers" aria-label="كتب تسويق مختارة">
+        <div class="hero-cover cover-one"><img src="images/book-03.jpg" alt="غلاف كتاب البقرة الأرجوانية"><span>البقرة<br>الأرجوانية</span></div>
+        <div class="hero-cover cover-two"><img src="images/book-02.jpg" alt="غلاف كتاب التسويق 5.0"><span>التسويق 5.0</span></div>
+        <div class="hero-cover cover-three"><img src="images/book-01.jpg" alt="غلاف كتاب اجتذاب العملاء"><span>اجتذاب<br>العملاء</span></div>
+      </div>
+    </section>
+    <section class="home-section featured-section">
+      <div class="section-heading"><h2>كتبنا المميزة</h2><a href="books.html">اكتشف جميع الكتب <span aria-hidden="true">←</span></a></div>
+      <div class="featured-grid" data-book-shelf="featured"></div>
+    </section>
+    <section class="home-section products-section">
+      <div class="section-heading"><h2>اكتشف منتجاتنا</h2><a href="products.html">اكتشف المنتجات <span aria-hidden="true">←</span></a></div>
+      <div class="featured-grid" data-product-placeholders></div>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="brand" href="index.html"><span>Marketer’s</span> <b>Store</b></a><p>وجهتك لعالم التسويق</p></footer>
+  <div class="search-panel" aria-hidden="true"><div class="search-inner"><label for="site-search">ابحث عن كتاب</label><input id="site-search" type="search" placeholder="اسم الكتاب أو المؤلف"><button type="button" class="search-close" aria-label="إغلاق البحث">×</button><div class="search-results" aria-live="polite"></div></div></div>
+  <div class="drawer-backdrop"></div><aside class="cart-drawer" aria-label="سلة التسوق" aria-hidden="true"><div class="drawer-heading"><h2>سلة التسوق</h2><button class="drawer-close" type="button" aria-label="إغلاق السلة">×</button></div><div class="cart-items"></div><div class="cart-footer"><div class="cart-total"><span>المجموع</span><strong>JOD 0.00</strong></div><a class="checkout-button" href="checkout.html" aria-disabled="true">إتمام الطلب والدفع</a></div></aside>
+</body>
+</html>
